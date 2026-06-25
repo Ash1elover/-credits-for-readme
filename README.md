@@ -8,3 +8,5 @@ The images and photographs in this readme are provided as credit; I respect the 
 
 <img width="735" height="545" alt="Image" src="https://github.com/user-attachments/assets/dd6b0620-d328-4310-bfe6-707c8ed85d81" />
 - I found this one from pinterest the artist is Patscatwo ! I really love their/her/his art style too<3
+
+- my pfp's is from tiktok! The artist's account: linkuu_521

@@ -2,3 +2,7 @@
 
 - This one is from a youtube video! creator is M1lKyWay you can go and watch their/her/his animations!(I really love their/her/his animations btw)
 - The video name is : Eggchan's Theory of Happiness 
+
+<img width="735" height="545" alt="Image" src="https://github.com/user-attachments/assets/dd6b0620-d328-4310-bfe6-707c8ed85d81" />
+- I found this one from pinterest the artist is Patscatwo !
+- I really love their/her/his art style too<3
